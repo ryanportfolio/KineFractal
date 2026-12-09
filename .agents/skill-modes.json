@@ -59,6 +59,7 @@
     "climb-loop": "native",
     "untangle": "native",
     "user-walk": "native",
-    "long-horizon-lite": "disabled"
+    "long-horizon-lite": "disabled",
+    "jeeves": "native"
   }
 }
