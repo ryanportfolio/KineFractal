@@ -13,16 +13,16 @@ Won't compromise on:
 
 The engine itself (Python: `fearlab/`, `worker/`) lives in the private `ryanportfolio/range` repo. This repo holds only the site.
 
-## Default prose mode: caveman ultra
+## Default prose mode: caveman
 
-Invoke the `caveman` skill at **ultra** at session start. Applies to all prose replies, this and every future session.
+Session replies use the `caveman` style. If its rules are not already in your context as the output style, invoke the `caveman` skill before your first reply. Applies to every session.
 
 - Code, commits, PRs, file contents, symbols, API names, error strings stay normal, never abbreviated.
 - Honor the skill's auto-clarity carve-outs: security warnings, irreversible-action confirmations, ambiguous multi-step sequences → plain prose, then resume.
 
 ## Always-on cleanup
 
-Caveman covers chat replies only. Anything written to a file or for another reader (docs, READMEs, UI copy, emails, commit messages, PR text) uses the `writing` skill in normal prose. Preserve facts, caveats, exact quotations, code and identifiers. No jargon, in chat or in files: say what a thing does in plain words instead of coining labels, internal codes or shorthand the reader hasn't seen. If a new term is unavoidable, define it the first time.
+Caveman covers chat replies and files that only agents read. Anything written for another reader (docs, READMEs, UI copy, emails, commit messages, PR text) uses the `writing` skill in normal prose. Preserve facts, caveats, exact quotations, code and identifiers. No jargon, in chat or in files: say what a thing does in plain words instead of coining labels, internal codes or shorthand the reader hasn't seen. If a new term is unavoidable, define it the first time.
 
 ## CRITICAL: Verification
 
